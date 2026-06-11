@@ -1,0 +1,6 @@
+{
+  "name": "Inamku",
+  "description": "Agente Pedagógico para la Revitalización de la Lengua Pasto (Qwastu)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

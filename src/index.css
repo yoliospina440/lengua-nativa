@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Domine:wght@400;700&family=Work+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500;600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Work Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Domine", ui-serif, Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  
+  --color-surface: #fcf9f0;
+  --color-surface-dim: #dddad1;
+  --color-surface-bright: #fcf9f0;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f6f3ea;
+  --color-surface-container: #f1eee5;
+  --color-surface-container-high: #ebe8df;
+  --color-surface-container-highest: #e5e2da;
+  --color-on-surface: #1c1c17;
+  --color-on-surface-variant: #41493a;
+  --color-inverse-surface: #31312b;
+  --color-inverse-on-surface: #f4f1e8;
+  --color-outline: #717a69;
+  --color-outline-variant: #c1c9b6;
+  --color-surface-tint: #2f6c00;
+  --color-primary: #2e6900;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #448319;
+  --color-on-primary-container: #f9ffed;
+  --color-inverse-primary: #93d966;
+  --color-secondary: #795903;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #fed176;
+  --color-on-secondary-container: #785802;
+  --color-tertiary: #526300;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #687d08;
+  --color-on-tertiary-container: #fcffe2;
+  --color-error: #ba1a1a;
+  --color-on-error: #ffffff;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000a;
+  
+  --color-deep-moss: #5B9C31;
+  --color-terracotta-ochre: #9C7826;
+  --color-paramo-olive: #869C2C;
+  --color-stone-gray: #9C8E50;
+  --color-earth-dust: #9C942C;
+  --color-sacred-warning: #722F37;
+  --color-hídrico-blue: #E0F2F1;
+}
+
+@layer utilities {
+  .animate-fade-in {
+    animation: fadeIn 0.2s ease-out forwards;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
